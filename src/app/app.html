@@ -1,7 +1,11 @@
 <div class="container my-5">
   <!-- Cabecero centrado -->
   <!-- Componente: Cabecero -->
-  <app-cabecero/>
+  <app-cabecero 
+    [presupuestoTotal] = "getPresupuestoTotal()"
+    [ingresoTotal] = "getIngresoTotal()"
+    [egresoTotal] = "getEgresoTotal()"
+    [porcentajeTotal] = "getPorcentajeTotal()"/>
   <!-- Formulario centrado -->
   <!-- Componente: Formulario -->
   <app-formulario/>
@@ -13,7 +17,7 @@
     </div>
     <!-- Componente: Egresos -->
     <div class="col-md-6">
-      <app-egreso/>
+      <app-egreso [ingresoTotal] = "getIngresoTotal()"/>
     </div>
   </div>
 </div>
